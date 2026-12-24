@@ -4,8 +4,6 @@
   "buildCommand": "npm run build",
   "outputDirectory": "build",
   "rewrites": [
-    { "source": "/about", "destination": "/index.html" },
-    { "source": "/addsignature", "destination": "/index.html" },
-    { "source": "/verifysignature", "destination": "/index.html" }
+    { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
