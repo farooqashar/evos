@@ -29,6 +29,7 @@ function App() {
 
           {/* Routes */}
           <Routes>
+            <Route path="/" element={null} />
             <Route path="/addsignature" element={<AddSignature />} />
             <Route path="/verifysignature" element={<EVOS />} />
             <Route path="/about" element={<About />} />
